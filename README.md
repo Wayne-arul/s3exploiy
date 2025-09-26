@@ -26,7 +26,7 @@ A simple Python CLI tool to perform basic reconnaissance on Amazon S3 buckets us
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/s3exploiy.git
+git clone https://github.com/Wayne-arul/s3exploiy.git
 cd s3exploiy
 ```
 
